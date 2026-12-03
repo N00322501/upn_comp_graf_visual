@@ -1,0 +1,7 @@
+pygame-ce
+PyOpenGL
+PyOpenGL-accelerate
+numpy
+PyGLM
+transitions
+pyinstaller

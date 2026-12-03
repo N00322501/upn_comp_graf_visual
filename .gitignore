@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Datos locales en tiempo de ejecución (se regeneran en data/)
+data/*
+!data/.gitkeep
+
+# Build y distribución (PyInstaller / Inno Setup)
+build/
+dist/
+*.spec
+!GaleriaDeTiro3D.spec
+*.zip
+*.iss
+Output/
+
+# Documentación / presentaciones locales y temporales de Office
+*.docx
+*.doc
+*.pptx
+*.ppt
+GUIA_SUSTENTACION.md
+~$*
+*.tmp
+*.bak
+
+# Editores / Entorno / SO
+.env
+.env.*
+*.log
+.vscode/
+.idea/
+.obsidian/
+Thumbs.db
+desktop.ini
+.DS_Store
